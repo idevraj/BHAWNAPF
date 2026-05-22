@@ -1,0 +1,16 @@
+{
+  "name": "bhawna-portfolio",
+  "version": "1.0.0",
+  "description": "Portfolio for Bhawna Kumari - Prompt Engineer",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx serve ."
+  },
+  "keywords": [
+    "portfolio",
+    "prompt-engineer",
+    "automation"
+  ],
+  "author": "Bhawna Kumari",
+  "license": "MIT"
+}
